@@ -1,4 +1,25 @@
-# <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"> Hola, soy PepeAngell
+<div align="center">
+
+# <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"> PepeAngell
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&pause=1000&color=FF4D00&center=true&vCenter=true&width=900&lines=ESP32+Firmware+Developer;RF+%2F+WiFi+%2F+BLE+Researcher;Cyberdeck+Builder;Embedded+Systems+Engineer;Creator+of+BWifiKill" />
+
+<br>
+<br>
+
+<a href="https://github.com/pepeangell?tab=followers" target="_blank">
+<img src="https://img.shields.io/github/followers/pepeangell?style=for-the-badge&color=FF4D00&labelColor=0D1117" />
+</a>
+
+<a href="https://github.com/pepeangell?tab=repositories" target="_blank">
+<img src="https://img.shields.io/badge/ESP32-Firmware_Projects-FF6A00?style=for-the-badge&labelColor=0D1117" />
+</a>
+
+<a href="https://github.com/pepeangell?tab=stars" target="_blank">
+<img src="https://img.shields.io/github/stars/pepeangell?style=for-the-badge&color=FF2200&labelColor=0D1117" />
+</a>
+
+</div>
 
 <div align="center">
 
@@ -42,32 +63,19 @@
 
 ---
 
-# 🚀 Featured Projects
+# 🚀 Proyectos Destacados
 
-## 🔥 BWifiKill
+<div align="center">
 
-Advanced ESP32 Network Suite with:
+| Firmware                            | Description                                                                                                     |
+| ----------------------------------- | --------------------------------------------------------------------------------------------------------------- |
+| 🔥 **BWifiKill-ESP32**              | Suite avanzada para ESP32 con herramientas RF, monitoreo de paquetes, análisis WiFi e interfaz estilo cyberdeck |
+| 🚀 **BWifiKill-ESP32-V4.0**         | Nueva generación con interfaz más fluida, sistemas RF avanzados y renderizado TFT optimizado                    |
+| 📺 **ESP32-TOOLS-PRO-480x320-V2.0** | Firmware profesional para pantallas TFT 480x320 con soporte dual NRF24                                          |
+| 💻 **CYBERDECK-MINI-ESP32**         | Proyecto cyberdeck portátil basado en ESP32 enfocado en utilidades inalámbricas embebidas                       |
+| ⚡ **ESP32-TOOLS-MODERN**            | Toolkit moderno para ESP32 con interfaz mejorada, herramientas inalámbricas y efectos visuales                  |
 
-* WiFi tools
-* BLE utilities
-* RF analysis
-* Packet monitoring
-* Spectrum visualization
-* NRF24 integrations
-* TFT animated UI
-* Embedded cyberdeck style interface
-
-### Main Features
-
-✔ WiFi Scanner
-✔ BLE Scanner
-✔ RF Spectrum Analyzer
-✔ Packet Monitor
-✔ ESP-NOW Tools
-✔ NRF24 Utilities
-✔ Animated TFT Interface
-✔ Audio Feedback System
-✔ Real-time Signal Visualization
+</div>
 
 ---
 
@@ -101,7 +109,7 @@ Features:
 
 ---
 
-# 🛠️ Technologies & Hardware
+# 🛠️ Tecnologías y Hardware
 
 <div align="center">
 
@@ -125,19 +133,29 @@ Features:
 
 ---
 
-# 📊 GitHub Statistics
+# 📊 Estadísticas de GitHub
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=pepeangell&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=pepeangell&show_icons=true&theme=transparent&title_color=FF4D00&text_color=FFFFFF&icon_color=FF2200&border_color=FF4D00&bg_color=00000000" />
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pepeangell&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pepeangell&layout=compact&theme=transparent&title_color=FF4D00&text_color=FFFFFF&border_color=FF4D00&bg_color=00000000" />
+
+<br>
+<br>
+
+<img width="70%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=pepeangell&theme=github_dark" />
+
+<br>
+<br>
+
+<img width="70%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=pepeangell&theme=github_dark" />
 
 </div>
 
 ---
 
-# 📈 Activity Graph
+# 📈 Actividad
 
 <div align="center">
 
@@ -147,34 +165,26 @@ Features:
 
 ---
 
-# 🌐 Socials
+# 🌐 Redes
 
 <div align="center">
 
-<a href="https://github.com/pepeangell">
-<img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" />
+<a href="https://github.com/pepeangell" target="_blank">
+<img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
-<a href="https://instagram.com/pepeangelll">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+<a href="https://instagram.com/pepeangelll" target="_blank">
+<img src="https://img.shields.io/badge/Instagram-FF2200?style=for-the-badge&logo=instagram&logoColor=white" />
+</a>
+
+<a href="https://www.linkedin.com/in/joseangell/" target="_blank">
+<img src="https://img.shields.io/badge/LinkedIn-FF6A00?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
 </div>
 
 ---
 
-# ⚡ Fun Facts
-
-```cpp
-while(true){
-    scanWiFi();
-    analyzeRF();
-    monitorPackets();
-    buildCyberdecks();
-}
-```
-
----
 
 <div align="center">
 
@@ -188,6 +198,6 @@ while(true){
 
 <div align="center">
 
-"Turning ESP32 boards into cyberpunk tools one firmware at a time."
+"Convirtiendo placas ESP32 en herramientas cyberpunk, un commit a la vez."
 
 </div>
