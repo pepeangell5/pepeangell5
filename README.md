@@ -144,19 +144,19 @@ Features:
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=pepeangell5&show_icons=true&theme=transparent&title_color=FF4D00&text_color=FFFFFF&icon_color=FF2200&border_color=FF4D00&bg_color=00000000" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pepeangell5&layout=compact&theme=transparent&title_color=FF4D00&text_color=FFFFFF&border_color=FF4D00&bg_color=00000000" />
+<img width="70%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=pepeangell5&theme=gruvbox" />
 
 <br>
 <br>
 
-<img width="70%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=pepeangell5&theme=github_dark" />
+<img width="34%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=pepeangell5&theme=gruvbox" />
+<img width="34%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=pepeangell5&theme=gruvbox&utcOffset=-7" />
 
 <br>
 <br>
 
-<img width="70%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=pepeangell5&theme=github_dark" />
+<img width="34%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=pepeangell5&theme=gruvbox" />
+<img width="34%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=pepeangell5&theme=gruvbox" />
 
 </div>
 
