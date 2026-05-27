@@ -14,12 +14,12 @@
 
 <div align="center">
 
-<img width="52%" src="https://github-readme-stats.vercel.app/api?username=pepeangell5&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&custom_title=Mis%20Estadísticas%20de%20GitHub&title_color=FF4D00&text_color=FFFFFF&icon_color=FF6A00&border_color=111827&bg_color=06111F&hide_border=false" />
+<img width="520" src="https://awesome-github-stats.azurewebsites.net/user-stats/pepeangell5?cardType=github&theme=github-dark&preferLogin=true&Background=07111F&Title=FF4D00&Text=FFFFFF&Ring=FF2200" />
 
 <br>
 <br>
 
-<img width="42%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pepeangell5&layout=compact&custom_title=Mis%20Lenguajes%20de%20Programación&title_color=FF4D00&text_color=FFFFFF&border_color=111827&bg_color=06111F&hide_border=false" />
+<img width="420" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=pepeangell5&theme=gruvbox" />
 
 </div>
 
@@ -27,9 +27,19 @@
 
 <div align="center">
 
-<a href="https://github.com/pepeangell5?tab=followers" target="_blank">
-<img src="https://img.shields.io/github/followers/pepeangell5?style=for-the-badge&label=Followers&color=FF4D00&labelColor=111827" />
+<a href="https://github.com/pepeangell5?tab=followers" target="_blank" rel="noopener noreferrer">
+<img src="https://img.shields.io/github/followers/pepeangell5?style=for-the-badge&label=FOLLOWERS&color=FF4D00&labelColor=111827" />
 </a>
+
+<a href="https://github.com/pepeangell5?tab=repositories" target="_blank" rel="noopener noreferrer">
+<img src="https://img.shields.io/badge/ESP32-FIRMWARE_PROJECTS-FF6A00?style=for-the-badge&labelColor=111827" />
+</a>
+
+<a href="https://github.com/pepeangell5?tab=stars" target="_blank" rel="noopener noreferrer">
+<img src="https://img.shields.io/github/stars/pepeangell5?style=for-the-badge&label=STARS&color=FF2200&labelColor=111827" />
+</a>
+
+</div>
 
 <a href="https://github.com/pepeangell5?tab=repositories" target="_blank">
 <img src="https://img.shields.io/badge/ESP32-Firmware_Projects-FF6A00?style=for-the-badge&labelColor=111827" />
