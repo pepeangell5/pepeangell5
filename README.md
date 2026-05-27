@@ -41,16 +41,6 @@
 
 </div>
 
-<a href="https://github.com/pepeangell5?tab=repositories" target="_blank">
-<img src="https://img.shields.io/badge/ESP32-Firmware_Projects-FF6A00?style=for-the-badge&labelColor=111827" />
-</a>
-
-<a href="https://github.com/pepeangell5?tab=stars" target="_blank">
-<img src="https://img.shields.io/github/stars/pepeangell5?style=for-the-badge&label=Stars&color=FF2200&labelColor=111827" />
-</a>
-
-</div>
-
 ---
 
 # 📡 Sobre mí
