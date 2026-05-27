@@ -1,36 +1,43 @@
 <div align="center">
 
-# <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"> PepeAngell
+# 👋 PepeAngell
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&pause=1000&color=FF4D00&center=true&vCenter=true&width=900&lines=ESP32+Firmware+Developer;RF+%2F+WiFi+%2F+BLE+Researcher;Cyberdeck+Builder;Embedded+Systems+Engineer;Creator+of+BWifiKill" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&pause=1000&color=FF4D00&center=true&vCenter=true&width=900&lines=Embedded+Systems+Engineer;ESP32+Firmware+Developer;RF+%2F+WiFi+%2F+BLE+Researcher;Cyberdeck+Builder;Creator+of+BWifiKill" />
 
 <br>
-<br>
 
-<a href="https://github.com/pepeangell5?tab=followers" target="_blank">
-<img src="https://img.shields.io/github/followers/pepeangell?style=for-the-badge&color=FF4D00&labelColor=0D1117" />
-</a>
-
-<a href="https://github.com/pepeangell5?tab=repositories" target="_blank">
-<img src="https://img.shields.io/badge/ESP32-Firmware_Projects-FF6A00?style=for-the-badge&labelColor=0D1117" />
-</a>
-
-<a href="https://github.com/pepeangell5?tab=stars" target="_blank">
-<img src="https://img.shields.io/github/stars/pepeangell5?style=for-the-badge&color=FF2200&labelColor=0D1117" />
-</a>
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1200&color=00F7FF&center=true&vCenter=true&width=700&lines=Cyberdeck+Builder;ESP32+Tools+Developer;Wireless+Firmware+Projects;NRF24+%2F+TFT+%2F+BLE+Systems" />
 
 </div>
 
+---
+
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=ESP32+Firmware+Developer;RF+%2F+WiFi+%2F+BLE+Projects;Creator+of+BWifiKill;Cyberdeck+Builder;Embedded+Systems+Engineer" />
+<img width="52%" src="https://github-readme-stats.vercel.app/api?username=pepeangell5&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&custom_title=Mis%20Estadísticas%20de%20GitHub&title_color=FF4D00&text_color=FFFFFF&icon_color=FF6A00&border_color=111827&bg_color=06111F&hide_border=false" />
 
 <br>
 <br>
 
-<img src="https://img.shields.io/github/followers/pepeangell5?style=for-the-badge&color=00F7FF&labelColor=0D1117" />
-<img src="https://img.shields.io/github/stars/pepeangell5?style=for-the-badge&color=00F7FF&labelColor=0D1117" />
-<img src="https://img.shields.io/badge/ESP32-Projects-00F7FF?style=for-the-badge&labelColor=0D1117" />
+<img width="42%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pepeangell5&layout=compact&custom_title=Mis%20Lenguajes%20de%20Programación&title_color=FF4D00&text_color=FFFFFF&border_color=111827&bg_color=06111F&hide_border=false" />
+
+</div>
+
+<br>
+
+<div align="center">
+
+<a href="https://github.com/pepeangell5?tab=followers" target="_blank">
+<img src="https://img.shields.io/github/followers/pepeangell5?style=for-the-badge&label=Followers&color=FF4D00&labelColor=111827" />
+</a>
+
+<a href="https://github.com/pepeangell5?tab=repositories" target="_blank">
+<img src="https://img.shields.io/badge/ESP32-Firmware_Projects-FF6A00?style=for-the-badge&labelColor=111827" />
+</a>
+
+<a href="https://github.com/pepeangell5?tab=stars" target="_blank">
+<img src="https://img.shields.io/github/stars/pepeangell5?style=for-the-badge&label=Stars&color=FF2200&labelColor=111827" />
+</a>
 
 </div>
 
@@ -190,7 +197,7 @@ Features:
 
 ## 👁️ Visitors
 
-<img src="https://komarev.com/ghpvc/?username=pepeangell&style=for-the-badge&color=00F7FF" />
+<img src="https://komarev.com/ghpvc/?username=pepeangell5&style=for-the-badge&color=FF4D00" />
 
 </div>
 
