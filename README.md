@@ -194,8 +194,8 @@ Features:
 <img src="https://img.shields.io/badge/Instagram-FF2200?style=for-the-badge&logo=instagram&logoColor=white" />
 </a>
 
-<a href="https://www.linkedin.com/in/joseangell/" target="_blank">
-<img src="https://img.shields.io/badge/LinkedIn-FF6A00?style=for-the-badge&logo=linkedin&logoColor=white" />
+<a href="https://www.facebook.com/esp32-tools" target="_blank" rel="noopener noreferrer">
+<img src="https://img.shields.io/badge/Facebook-ESP32--TOOLS-FF6A00?style=for-the-badge&logo=facebook&logoColor=white" />
 </a>
 
 </div>
