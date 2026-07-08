@@ -180,7 +180,7 @@ Features:
 <img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
-<a href="https://instagram.com/pepeangelll" target="_blank">
+<a href="https://instagram.com/esp32_tools" target="_blank">
 <img src="https://img.shields.io/badge/Instagram-FF2200?style=for-the-badge&logo=instagram&logoColor=white" />
 </a>
 
